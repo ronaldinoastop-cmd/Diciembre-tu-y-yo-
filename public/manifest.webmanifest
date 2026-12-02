@@ -1,0 +1,10 @@
+{
+  "name": "Diciembre, tú y yo",
+  "short_name": "Diciembre",
+  "description": "31 días. Dos historias. Un diciembre para recordar.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1c1017",
+  "theme_color": "#35121f",
+  "icons": []
+}
